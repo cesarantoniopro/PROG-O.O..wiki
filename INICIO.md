@@ -1,4 +1,5 @@
-CONTENIDO
+# CONTENIDO
 
-1. GUIA DEL PRIMER PARCIAL
+[1. GUIA DEL PRIMER PARCIAL](https://github.com/cesarantoniopro/poo/wiki/Gu%C3%ADa-de-Estudio:-Primer-Parcial-P.O.O.)
+
 2. Actividad 3 - Blackboard
